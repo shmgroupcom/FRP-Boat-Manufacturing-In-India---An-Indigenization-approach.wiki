@@ -38,9 +38,9 @@ b. Army / Border security Force
 1. Patrol boats
 
 
-[FRP Boat Manufacturers in India ](http://shmgroup.com/boats-yachts.php)
+FRP Boat Manufacturers in India
 
 [FRP Boat Manufacturers in India](http://shmgroup.com/boats-yachts.php) are now able to indigenize a range of boats from commercial to military applications. Suppliers in India are now able to manufacture boats with advanced and hybrid composites that deliver higher speed performance and offer high level of safety.
 Post 2015, initiatives like Make in India drive have enabled the Indian boat manufacturers to have their own design, development and localization plan in India. Many of the suppliers of boats to Indian Military applications have been benefited due to this initiative.
-SHM Shipcare is one of the FRP boat manufacturer in India. SHM Shipcare designs and develops FRP boats for commercial and military applications.
+SHM Shipcare is one of the [FRP Boat Manufacturers in India](http://shmgroup.com/boats-yachts.php). SHM Shipcare designs and develops FRP boats for commercial and military applications.
 SHM Shipcare has been supplying the immediate support FRP boats (ISV’s) to the Indian Navy. SHM Shipcare has actively participated in Make in India drive to make and deliver boats for the Indian Military applications.
